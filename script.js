@@ -174,4 +174,6 @@ audio.onended = () => {
   playSong((current + 1) % songs.length);
 };
 
-renderSongs();
+renderSongs();if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("./sw.js");
+}
