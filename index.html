@@ -50,15 +50,44 @@
   </section>
 </main>
 
+
 <div class="player" id="player">
-  <div class="now-playing">
-    <div class="mini-art" id="miniArt">V</div>
-    <div class="track-info">
-      <strong id="playerTitle">Select a track</strong>
-      <small id="playerArtist">VYBE Music</small>
+
+  <div class="player-header">
+    <button id="closePlayer">⌄</button>
+    <span>NOW PLAYING</span>
+    <button id="moreBtn">•••</button>
+  </div>
+
+  <div class="large-art" id="largeArt">
+    <span>VYBE</span>
+  </div>
+
+  <div class="full-track-info">
+    <div>
+      <h2 id="playerTitle">Select a track</h2>
+      <p id="playerArtist">VYBE Sounds</p>
     </div>
     <button id="likeBtn" class="icon-btn">♡</button>
   </div>
+
+  <div class="progress-area">
+    <span id="currentTime">0:00</span>
+    <input type="range" id="progress"
+      value="0" min="0" max="100">
+    <span id="duration">0:00</span>
+  </div>
+
+  <div class="controls">
+    <button id="shuffleBtn">⤨</button>
+    <button id="prevBtn">|◀</button>
+    <button id="playBtn" class="play-btn">▶</button>
+    <button id="nextBtn">▶|</button>
+    <button id="repeatBtn">↻</button>
+  </div>
+
+</div>
+
 
   <div class="progress-area">
     <span id="currentTime">0:00</span>
