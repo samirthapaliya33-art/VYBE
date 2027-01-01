@@ -1,0 +1,11 @@
+
+{
+  "name": "VYBE Music",
+  "short_name": "VYBE",
+  "description": "Your music. Your world.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "icons": []
+}
